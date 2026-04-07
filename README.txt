@@ -1,0 +1,8 @@
+MILLENARY ADVENTURE_HYPERURANIUM
+
+---------------------------------------------------------------------------------------------------------------------
+"All'interno di un luogo senza spazio né tempo..." 
+così inizia Millenary Adventure gioco realizzato dal team Hyperuranium dell' ISS Enrico Fermi di Sarno.
+In questo platform nato tra gli orologi molli di Dalì ed i manichini inespressivi ed inquietanti di De Chirico vi ritroverete a seguire il protagonista il quale, uscendo dalla caverna di Platone, verrà catapultato in varie ere secondo una linea temporale distorta, vedrete una soleggiata Grecia antica, un alienante futuro, passerete per il medioevo fino ad un' era moderna surrealista con il fine di tornare dove tutto è iniziato, alla caverna, dove però si dovrà lottare con un boss la cui figura, con le sembianze di una colonna (disegnata, assieme alle altre figure predominanti, a mano dal team stesso) è tratta da: "Le muse inquietanti" di De Chirico. per sconfiggerlo il protagonista dovrà scagliargli contro delle lancette le quali colpendo il boss fanno sì che gli effetti del tempo si abbattano sullo stesso, deteriorandolo.
+Per quanto concerne i potenziamenti acquistabili in gioco, è stata implementata la possibilità di personalizzare completamente la propria esperienza di gioco: con un account o in anonimo, l'utilizzo di un gamepad funzionalità sul volume della musica, fullscreen e molto altro verrà offerto al giocatore per rendere unica la sua esperienza di gioco, ma bisogna prestare attenzione a non perder tempo, letteralmente.
+----------------------------------------------------------------------------------------------------------------------
